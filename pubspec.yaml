@@ -38,6 +38,7 @@ dependencies:
   firebase_storage: ^13.0.4
   emoji_picker_flutter: ^4.3.0
   http: ^1.1.0
+  html_unescape: ^2.0.0
   image_picker: ^1.0.4
   camera: ^0.11.3
   #tensorflow_lite_flutter: ^3.0.0
@@ -47,6 +48,9 @@ dependencies:
   provider: ^6.1.5+1
   shared_preferences: ^2.2.2
   file_picker: ^10.3.3
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
 
 
   # The following adds the Cupertino Icons font to your application.
@@ -104,6 +108,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/
+    - .env
 
   # To add assets to your application, add an assets section, like this:
   # assets:
